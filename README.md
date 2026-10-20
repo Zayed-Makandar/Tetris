@@ -5,6 +5,8 @@ Classic Tetris in Python and pygame, with three difficulty levels, a persistent 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![pygame](https://img.shields.io/badge/pygame-2D_graphics-1f2937)
 
+**Completed:** 29 July 2024.
+
 <img alt="Tetris main menu with difficulty options and project credits" src="assets/main-menu.png" width="520">
 
 ## Features
